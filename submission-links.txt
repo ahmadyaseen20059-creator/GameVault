@@ -1,0 +1,54 @@
+Project Title: GameVault
+
+GitHub Repository:
+https://github.com/ahmadyaseen20059-creator/GameVault
+
+Deployed URL:
+
+ https://gamevault-fxo0.onrender.com
+
+
+
+Team Members:
+
+1. Name: Ahmad Yaseen Abd-Alrahman
+   Student ID: 2338429
+  Created and configured the Express.js and Node.js server.
+
+Connected the application to MongoDB using Mongoose.
+
+Created the User and Game models.
+
+Implemented the Games CRUD API (GET, GET by ID, POST, PUT, DELETE).
+
+Handled HTTP responses, errors, and database operations.
+
+2. Name: Abdelrahman Falah Al-Masadeh
+   Student ID: 2234766
+   Assigned Responsibilities:Implemented User Registration, Login, and Logout APIs.
+
+Applied password hashing for secure password storage.
+
+Configured session-based authentication and HTTP cookies.
+
+Implemented authorization to ensure users can only modify or delete their own games.
+
+Protected API operations against unauthorized access.
+
+3. Name: Abdallah Mohamad Daghmin
+   Student ID: 2339042
+   Assigned Responsibilities:Maintained and improved the React frontend from Milestone 1.
+
+Integrated the React application with the backend API using Fetch.
+
+Replaced mock data with data retrieved from MongoDB through the API.
+
+Connected the Add, Edit, and Delete functionality to the backend.
+
+Implemented loading, success, and error messages.
+
+Contributed to deploying the frontend and connecting it to the backend on Render.
+
+
+Final Commit Hash:
+627b915b53b7c0eec385ac53e86fa3c466e1e1dd
